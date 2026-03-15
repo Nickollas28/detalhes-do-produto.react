@@ -1,0 +1,24 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Brigadeiro",
+      "preco": 3
+    },
+    {
+      "id": 2,
+      "nome": "Beijinho",
+      "preco": 3
+    },
+    {
+      "id": 3,
+      "nome": "Trufa",
+      "preco": 5
+    },
+    {
+      "id": 4,
+      "nome": "Cupcake",
+      "preco": 8
+    }
+  ]
+}
